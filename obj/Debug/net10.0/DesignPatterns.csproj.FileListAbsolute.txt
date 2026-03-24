@@ -1,0 +1,14 @@
+/Users/rishavacharya/Desktop/design-patterns/bin/Debug/net10.0/DesignPatterns
+/Users/rishavacharya/Desktop/design-patterns/bin/Debug/net10.0/DesignPatterns.deps.json
+/Users/rishavacharya/Desktop/design-patterns/bin/Debug/net10.0/DesignPatterns.runtimeconfig.json
+/Users/rishavacharya/Desktop/design-patterns/bin/Debug/net10.0/DesignPatterns.dll
+/Users/rishavacharya/Desktop/design-patterns/bin/Debug/net10.0/DesignPatterns.pdb
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.AssemblyInfoInputs.cache
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.AssemblyInfo.cs
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.csproj.CoreCompileInputs.cache
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.dll
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/refint/DesignPatterns.dll
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.pdb
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.genruntimeconfig.cache
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/ref/DesignPatterns.dll
