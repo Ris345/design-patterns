@@ -1,3 +1,3 @@
-using DesignPatterns.Ambassador;
+using DesignPatterns.Sidecar;
 
-await AmbassadorDemo.RunAsync();
+await SidecarDemo.RunAsync();

@@ -12,3 +12,4 @@
 /Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.pdb
 /Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.genruntimeconfig.cache
 /Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/ref/DesignPatterns.dll
+/Users/rishavacharya/Desktop/design-patterns/obj/Debug/net10.0/DesignPatterns.sourcelink.json
